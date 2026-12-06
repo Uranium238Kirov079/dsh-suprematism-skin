@@ -1,0 +1,9 @@
+# Suprematism skin: the browser half owns the palette, this row owns the splash.
+- insert:
+    - id: suprematism-skin
+      name: dsh-suprematism-skin
+      config:
+        # Set to false to keep the palette and drop the startup animation.
+        splash: true
+        # true = once per local calendar day; false = on every cold start.
+        oncePerDay: true

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Suprematism skin",
+    "description": "Repaints the whole interface in four inks — graphite, ivory, vermilion and dark gold — with square corners, hairlines instead of shadows, and no backdrop blur. Dark mode is the night palette; light mode is a white-on-white variant. Adds a once-a-day startup animation: a concrete wall with an industrial skyline is erased from the exact centre by a black square, then the PROUN mark settles before the interface appears. Turn the bundle off to restore the stock appearance exactly.",
+    "detail": "docs/DETAIL.md"
+  }
+}
