@@ -1,4 +1,4 @@
-# dsh-suprematism-skin
+# PROUN
 
 至上主义皮肤 for DeepSeek Harness。四种墨色：石墨、象牙白、朱红、暗金。
 
@@ -26,7 +26,7 @@ not the app canvas. The animation plays once per local day by default.
 从 GitHub 安装（不需要 npm 账号）：
 
 ```
-dsh plugin add https://codeload.github.com/zszypf/dsh-suprematism-skin/tar.gz/refs/heads/main
+dsh plugin add https://codeload.github.com/Uranium238Kirov079/proun/tar.gz/refs/heads/main
 ```
 
 本地目录安装（开发期推荐）：
@@ -34,7 +34,7 @@ dsh plugin add https://codeload.github.com/zszypf/dsh-suprematism-skin/tar.gz/re
 1. 侧栏 **插件** → **添加插件**，选择本目录。
 2. 完全退出并重新打开 DSH，让注入的 `index.html` 生效。
 
-发布到 npm 之后：`pnpm add dsh-suprematism-skin`，或在插件管理器里搜索。
+发布到 npm 之后：`pnpm add dsh-proun`，或在插件管理器里搜索。（`proun` 这个 npm 名已被占用，所以包名带 `dsh-` 前缀。）
 
 > 启动动画依赖宿主的 `webserver/index-inject` 事件。若某个部署不经过 Host 服务
 > 页面（例如静态 file:// 启动），动画不会出现，配色照常生效。

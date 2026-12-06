@@ -1,7 +1,7 @@
 # Suprematism skin: the browser half owns the palette, this row owns the splash.
 - insert:
-    - id: suprematism-skin
-      name: dsh-suprematism-skin
+    - id: proun
+      name: dsh-proun
       config:
         # Set to false to keep the palette and drop the startup animation.
         splash: true

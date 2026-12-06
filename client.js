@@ -10,7 +10,7 @@
  */
 
 window.__ModuleLoader__.load({
-  id: 'dsh-suprematism-skin',
+  id: 'dsh-proun',
   factory() {
     /** token -> { light, dark } */
     const tokens = {
